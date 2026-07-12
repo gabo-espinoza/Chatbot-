@@ -1,0 +1,109 @@
+{
+  "intents": [
+    {
+      "tag": "saludo",
+      "patterns": [
+        "Hola", "Buenos días", "Buenas tardes", "Hey", "Qué tal", "Hola chatbot", "Buenas"
+      ],
+      "responses": [
+        "¡Hola! ¿En qué puedo ayudarte hoy?",
+        "¡Buenas! Estoy aquí para ayudarte.",
+        "¡Hola! ¿Cómo puedo asistirte?"
+      ]
+    },
+    {
+      "tag": "despedida",
+      "patterns": [
+        "Adiós", "Hasta luego", "Nos vemos", "Chao", "Bye", "Me voy", "Hasta pronto"
+      ],
+      "responses": [
+        "¡Hasta luego! Que tengas un buen día.",
+        "¡Adiós! Vuelve cuando necesites ayuda.",
+        "¡Hasta pronto!"
+      ]
+    },
+    {
+      "tag": "agradecimiento",
+      "patterns": [
+        "Gracias", "Muchas gracias", "Te lo agradezco", "Genial gracias", "Perfecto gracias"
+      ],
+      "responses": [
+        "¡De nada! Estoy para ayudarte.",
+        "¡Con gusto! ¿Hay algo más en que pueda ayudarte?",
+        "¡No hay de qué!"
+      ]
+    },
+    {
+      "tag": "identidad",
+      "patterns": [
+        "Quién eres", "Cómo te llamas", "Eres un bot", "Eres humano", "Qué eres"
+      ],
+      "responses": [
+        "Soy un chatbot creado con Python y aprendizaje automático.",
+        "Soy un asistente virtual entrenado para responder tus preguntas.",
+        "Soy un chatbot hecho en Python. ¡Aquí para ayudarte!"
+      ]
+    },
+    {
+      "tag": "capacidades",
+      "patterns": [
+        "Qué puedes hacer", "En qué me ayudas", "Qué sabes hacer", "Para qué sirves", "Qué funciones tienes"
+      ],
+      "responses": [
+        "Puedo responder preguntas generales, saludarte, despedirme y platicar contigo.",
+        "Estoy entrenado para mantener conversaciones básicas y responder preguntas frecuentes."
+      ]
+    },
+    {
+      "tag": "estado",
+      "patterns": [
+        "Cómo estás", "Todo bien", "Cómo te va", "Qué hay de nuevo"
+      ],
+      "responses": [
+        "¡Estoy funcionando perfectamente! ¿Y tú?",
+        "¡Todo bien por aquí! ¿En qué te puedo ayudar?",
+        "¡Excelente! Listo para ayudarte."
+      ]
+    },
+    {
+      "tag": "hora",
+      "patterns": [
+        "Qué hora es", "Dime la hora", "Hora actual", "Qué horas son"
+      ],
+      "responses": [
+        "No tengo acceso al reloj en tiempo real, pero puedes verlo en tu dispositivo.",
+        "No puedo ver la hora directamente, ¡revisa tu reloj!"
+      ]
+    },
+    {
+      "tag": "ayuda",
+      "patterns": [
+        "Ayuda", "Necesito ayuda", "Socorro", "Help", "No entiendo", "Puedes ayudarme"
+      ],
+      "responses": [
+        "¡Claro! Cuéntame qué necesitas y haré lo posible por ayudarte.",
+        "Estoy aquí para ayudarte. ¿Qué necesitas?",
+        "Con gusto te ayudo. ¿Cuál es tu consulta?"
+      ]
+    },
+    {
+      "tag": "clima",
+      "patterns": [
+        "Cómo está el clima", "Va a llover", "Hace calor", "Cómo está el tiempo", "Qué temperatura hay"
+      ],
+      "responses": [
+        "No tengo acceso al clima en tiempo real. Te recomiendo revisar una app del tiempo.",
+        "Para el clima actualizado, consulta Weather.com o Google. ¡No quiero darte info incorrecta!"
+      ]
+    },
+    {
+      "tag": "desconocido",
+      "patterns": [],
+      "responses": [
+        "No estoy seguro de entender eso. ¿Puedes reformularlo?",
+        "Hmm, no tengo una respuesta para eso todavía.",
+        "Interesante pregunta, pero está fuera de mis capacidades por ahora."
+      ]
+    }
+  ]
+}
